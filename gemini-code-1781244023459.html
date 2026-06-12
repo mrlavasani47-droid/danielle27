@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shy Lavasani Cafe</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcf9f5;
+            color: #4a3b32;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8c6d58;
+            color: #ffffff;
+            text-align: center;
+            padding: 3.5rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.6rem;
+            font-family: Georgia, serif;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 0.75rem 0 0 0;
+            font-size: 1.2rem;
+            opacity: 0.95;
+            font-style: italic;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            color: #614a3c;
+            border-bottom: 2px solid #e8dfd8;
+            padding-bottom: 0.5rem;
+            margin-top: 2.5rem;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        @media (min-width: 600px) {
+            .menu-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        .drink-card {
+            background: #ffffff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            border: 1px solid #f0e6df;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .drink-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+        }
+        .drink-name {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #2b1f17;
+        }
+        .drink-price {
+            font-family: Georgia, serif;
+            color: #8c6d58;
+            font-weight: bold;
+        }
+        .drink-description {
+            font-size: 0.95rem;
+            color: #6e5d53;
+            margin: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-top: 4rem;
+            background-color: #e8dfd8;
+            color: #614a3c;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Shy Lavasani Cafe</h1>
+        <p>Drinks specially selected for Danielle's 27th Birthday :)</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Coffee Drinks</h2>
+        <div class="menu-grid">
+            
+            <div class="drink-card">
+                <div class="drink-header">
+                    <span class="drink-name">Classic Black</span>
+                    <span class="drink-price">$0.00</span>
+                </div>
+                <p class="drink-description">Smooth pour over coffee via a chemex. Just like our weekend in May together :)</p>
+            </div>
+
+            <div class="drink-card">
+                <div class="drink-header">
+                    <span class="drink-name">Latte</span>
+                    <span class="drink-price">$0.00</span>
+                </div>
+                <p class="drink-description">Freshly steamed milk with an espresso shot and agave sweetener syrup. Made with lots of love!!</p>
+            </div>
+
+            <div class="drink-card">
+                <div class="drink-header">
+                    <span class="drink-name">Iced Coffee</span>
+                    <span class="drink-price">$0.00</span>
+                </div>
+                <p class="drink-description">Your favorite. With your choice of how much ice (you can pick lots since I can just give you a refill!)</p>
+            </div>
+
+        </div>
+
+        <h2>Teas & Non-Coffee</h2>
+        <div class="menu-grid">
+
+            <div class="drink-card">
+                <div class="drink-header">
+                    <span class="drink-name">Iced Matcha Latte</span>
+                    <span class="drink-price">$0.00</span>
+                </div>
+                <p class="drink-description">Premium stone-ground Japanese matcha whisked with milk and served over ice with a hint of honey.</p>
+            </div>
+
+            <div class="drink-card">
+                <div class="drink-header">
+                    <span class="drink-name">London Fog</span>
+                    <span class="drink-price">$0.00</span>
+                </div>
+                <p class="drink-description">You said you wanted to go to London? Here's a London drink for you! Bright Earl Grey tea infused with honey and velvety steamed milk.</p>
+            </div>
+
+            <div class="drink-card">
+                <div class="drink-header">
+                    <span class="drink-name">Persian Tea</span>
+                    <span class="drink-price">$0.00</span>
+                </div>
+                <p class="drink-description">I heard you liked Persian things? You might like this! Black tea with hints of cardamom.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Happy 27th birthday sweetie. I appreciate you sm!! :)</p>
+    </footer>
+
+</body>
+</html>
